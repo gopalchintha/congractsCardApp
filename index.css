@@ -1,0 +1,5 @@
+.greeting {
+  color: #0f172a;
+  font-family: 'Roboto';
+  background-image:utl("https://assets.ccbp.in/frontend/react-js/congrats-card-watch-img.png") ;
+}
